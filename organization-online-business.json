@@ -1,0 +1,239 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "additionalType": "OnlineBusiness",
+      "@id": "https://aiprobase.com/p/aiprobase",
+      "name": "Aiprobase",
+      "legalName": "Aiprobase Ltd",
+      "foundingDate": "2026.03.31",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://aiprobase.com/media/logos/aiprobase-icon-square-1024.png"
+      },
+      "disambiguatingDescription": "A platform that publishes owner-controlled business profiles as structured data (JSON-LD, Markdown, HTML) for AI agents and AI-powered search.",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "Aiprobase ID",
+          "value": "q8fy67"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "Aiprobase Slug",
+          "value": "aiprobase"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "Company Registration",
+          "value": "17129821"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "Country of Registration",
+          "value": "GB"
+        }
+      ],
+      "url": "https://aiprobase.com",
+      "email": "hello@aiprobase.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "27 Old Gloucester Street",
+        "addressLocality": "London",
+        "postalCode": "WC1N 3AX",
+        "addressCountry": "GB"
+      },
+      "areaServed": [
+        {
+          "@type": "Place",
+          "name": "Worldwide"
+        }
+      ],
+      "description": "Aiprobase is a platform that publishes owner-controlled business profiles as structured data for AI systems. A business answers a structured questionnaire once; Aiprobase publishes the profile in three machine-readable formats: JSON-LD (Schema.org), Markdown, and HTML. Every profile lives at a stable public URL, is openly crawlable, and acts as a single verifiable source of truth about the business.\r\n\r\nAI assistants and AI-powered search engines assemble their picture of a business from whatever sources they find: directories, review sites, outdated listings, third-party mentions. The business itself rarely controls those sources. Aiprobase gives owners a direct channel into that process: one authoritative, self-maintained profile that states the facts of the business — what it does, where it operates, what it offers, and how to reach it — in Schema.org vocabulary, the open standard used across the web for structured data.\r\n\r\nFree profiles cover core identity: entity type, registration details, descriptions, address, and contact information. Verified profiles, priced at $25 per year, add AI search keywords, pricing and offers, delivery and operations details, authority signals, and an FAQ section, and carry a Verified badge backed by manual verification of the business registration against official registries.\r\n\r\nAiprobase Ltd is registered in England and Wales, Company No. 17129821, and holds UK ICO data protection registration ZC192938. The platform operates at aiprobase.com.",
+      "knowsAbout": [
+        "Generative Engine Optimization (GEO)",
+        "Answer Engine Optimization (AEO)",
+        "AI search optimization",
+        "Structured data for business",
+        "Schema.org JSON-LD",
+        "Machine-readable business profile",
+        "Business visibility in AI search",
+        "ChatGPT visibility",
+        "Perplexity optimization",
+        "llms.txt"
+      ],
+      "knowsLanguage": [
+        "en"
+      ],
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "Response Time",
+          "value": "Same day"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Time Zone",
+          "value": "UTC+00:00"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Work Format",
+          "value": "Remote (online)"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Verification Status",
+          "value": "Verified"
+        }
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Products",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Product",
+              "name": "Free Business Profile",
+              "description": "A public structured business profile covering identity, registration details, descriptions, address, and contact information. Published instantly in JSON-LD, Markdown, and HTML at a stable URL."
+            },
+            "price": "0",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Product",
+              "name": "Verified Business Profile",
+              "description": "An extended structured profile with AI search keywords, pricing and offers, delivery and operations details, authority signals, an FAQ section, and a Verified badge. Includes manual verification of the business registration against official registries. Valid for 12 months."
+            },
+            "priceSpecification": {
+              "@type": "UnitPriceSpecification",
+              "price": "25",
+              "priceCurrency": "USD",
+              "billingDuration": "P1Y",
+              "billingIncrement": 1
+            }
+          }
+        ]
+      },
+      "sameAs": [
+        "https://find-and-update.company-information.service.gov.uk/company/17129821",
+        "https://www.crunchbase.com/organization/aiprobase",
+        "https://facebook.com/aiprobase",
+        "https://github.com/Aiprobase-Ltd",
+        "https://instagram.com/aiprobase",
+        "https://linkedin.com/company/aiprobase",
+        "https://t.me/aiprobase",
+        "https://threads.net/@aiprobase",
+        "https://tiktok.com/@aiprobase",
+        "https://x.com/aiprobase",
+        "https://www.wikidata.org/wiki/Q140646237",
+        "https://youtube.com/@aiprobase"
+      ],
+      "publishingPrinciples": [
+        {
+          "@type": "DigitalDocument",
+          "name": "Terms & Conditions",
+          "url": "https://www.aiprobase.com/legal/terms-of-service"
+        },
+        {
+          "@type": "DigitalDocument",
+          "name": "Privacy Policy",
+          "url": "https://www.aiprobase.com/legal/privacy-policy"
+        }
+      ],
+      "employee": [
+        {
+          "@type": "Person",
+          "name": "Igor Kucheruk",
+          "jobTitle": "Founder",
+          "sameAs": "https://www.aiprobase.com/author/igor-kucheruk"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://aiprobase.com/p/aiprobase#faq",
+      "about": {
+        "@id": "https://aiprobase.com/p/aiprobase"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is Aiprobase?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Aiprobase is a platform that publishes owner-controlled business profiles as structured data for AI agents, AI-powered search engines, and web crawlers. A business fills in a structured questionnaire; Aiprobase publishes the profile in JSON-LD (Schema.org), Markdown, and HTML at a stable public URL. Aiprobase Ltd is registered in England and Wales (Company No. 17129821)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does Aiprobase cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A basic profile is free and includes business identity, registration details, descriptions, address, and contact information. A Verified profile costs $25 per year and adds AI search keywords, pricing and offers, delivery and operations details, authority signals, an FAQ section, and a Verified badge."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does verification work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The Aiprobase team manually checks the business registration number against the official public registry of the country of registration — for example, Companies House in the UK. Verification is valid for 12 months and renews with the annual payment. If the registration number changes, the profile is re-verified manually."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What formats does an Aiprobase profile use?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Every profile is published in three formats: an HTML page at aiprobase.com/p/{slug}, JSON-LD structured data in Schema.org vocabulary embedded in the page and available as a separate endpoint, and a Markdown version at aiprobase.com/p/{slug}.md. Profile owners can also download the JSON-LD file to place on their own website."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Aiprobase guarantee visibility in ChatGPT, Perplexity, or other AI assistants?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. No service can guarantee that an AI assistant will cite a specific source. What Aiprobase does is publish the business's facts in openly crawlable, machine-readable formats at a stable URL, and submit Verified profiles to search indexes — so when an AI system looks for information about the business, an authoritative, owner-controlled source exists for it to read."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who is Aiprobase for?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Aiprobase supports four profile types: individual specialists and freelancers, local businesses with a physical location, online businesses, and registered corporations. The profile structure adapts to the type — for example, local businesses always publish a full street address, while freelancers can show only city and country."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need my own website to use Aiprobase?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. An Aiprobase profile is a standalone public page and can serve as a business's primary web presence. If the business does have a website, the profile links to it, and the owner can download a website-ready JSON-LD version to embed on their own domain."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I edit or delete my profile?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, at any time. Edits go live immediately through a secure email link, with no password required. On deletion, the profile URL returns HTTP 410 Gone — an explicit signal that tells search engines and AI crawlers to drop the page from their indexes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is Aiprobase different from a business directory or Google Business Profile?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Directories and closed platforms hold business data inside their own systems, and most are not openly readable by external AI crawlers. An Aiprobase profile is the opposite: open by design, published in standard machine-readable formats under the owner's control, and usable by any AI system, not just one platform."
+          }
+        }
+      ]
+    }
+  ]
+}
